@@ -9,10 +9,10 @@ Check this list first. It takes a few minutes, and everything here is done with 
 | Android | 9 or later. Android 10 is what it was tested on. |
 | Graphics | OpenGL ES 2, which practically every Android screen has |
 | Screen | Landscape. Tested at 1920 x 1080. |
-| Free space | About 300 MB. The app is 113 MB, because the maps of Sri Lanka are inside it. |
+| Free space | About 300 MB. The app is 114 MB, because the maps of Sri Lanka are inside it. |
 | Live wallpapers | Needed only for the wallpaper. Without them, Car Scene still works as an app or as the home screen. |
 | GPS | For the speed, the trip card and the map view |
-| Internet | Only for the weather. Maps and navigation work without it. |
+| Internet | Only for the automatic weather. Maps and navigation work without it. |
 
 **Tested on one car only**, with Android 10. Another car may show the scene differently, block some screens or refuse apps from outside its own store.
 
@@ -24,7 +24,7 @@ The 3D car is always the same model in several colours. It does not change to ma
 
 - Windows, macOS or Linux, on the same Wi-Fi as the car
 - `adb`, from Google's [SDK Platform-Tools](https://developer.android.com/tools/releases/platform-tools). Unpack it and open a terminal in that folder.
-- The app, `CarScene-1.2.0.apk`, from the [releases page](https://github.com/semindra-labs/car-scene-launcher/releases)
+- The app, `CarScene-1.2.1.apk`, from the [releases page](https://github.com/semindra-labs/car-scene-launcher/releases)
 
 ## Connect the computer to the car
 
