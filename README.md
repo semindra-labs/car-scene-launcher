@@ -8,7 +8,7 @@ On the car's own screen, parked, with the live weather.
 
 **Start here:** [Before you install](docs/prerequisites.md) · [Set it as the wallpaper](docs/wallpaper.md) · [Download](https://github.com/semindra-labs/car-scene-launcher/releases) · [Video and pictures](#screenshots)
 
-**Status:** version 1.2.0 rebuilds the expressways, with signs, crash barriers, toll plazas and cards for joining, exits and leaving. It brings Colombo closer to the real city, with its skyline, seafront, landmarks, port and night lights, and adds the music light, paved towns, mapped street details and livelier water. It has been tested on one car, parked and while driving. Checked in detail while parked: the music light with Spotify, the car scene as wallpaper at 30 pictures a second, speed at a standstill, live weather, and the reality view with its small map at about 30 pictures a second. Not confirmed yet: that the car scene stays after the greeting.
+**Status:** the current version is 1.2.0. It has been tested on one car, a BYD Atto 3 with Android 10, parked and while driving. On that car the car scene and the reality view run at about 30 pictures a second. Not confirmed yet: that the car scene stays after the greeting.
 
 ## Car scene
 
@@ -56,13 +56,13 @@ Famous places have a shape of their own, simplified and set where OpenStreetMap 
 
 ## Screenshots
 
-The pictures at the top, of the music light and under [Reality view](#reality-view) are screenshots from the car, with the song that was playing painted over. The one of the music light is from 1.2.0, the others from an earlier version. Those below are drawn on a PC with the app's own code. The car's own cards and climate bar in them are cut out of the same screenshots. Not shown: the front camera, the app's home screen and the panel for choosing a place, which need the car.
+The pictures at the top, of the music light and under [Reality view](#reality-view) are screenshots from the car, with the song that was playing painted over. The one of the music light shows the current version; the others may differ from it in small details. Those below are drawn on a PC with the app's own code. The car's own cards and climate bar in them are cut out of the same screenshots. Not shown: the front camera, the app's home screen and the panel for choosing a place, which need the car.
 
 **Video**
 
-[![The greeting at night, the music light, then parts of the drives](docs/video/car-scene.gif)](docs/video/car-scene.mp4)
+[![The greeting at night, the music light, then parts of the drives](docs/video/car-scene.gif)](https://github.com/semindra-labs/car-scene-launcher/raw/main/docs/video/car-scene.mp4)
 
-[The whole video](docs/video/car-scene.mp4) (one minute, with music) shows the greeting, the music light, the colours that follow the speed, navigation in Colombo, joining an expressway, the airport expressway at night, the countdown to an exit in Drive mode, the sea front of Colombo, and Fort at night. It is drawn on a PC as well: the drives are simulated, and the name, the weather and the covers are examples. The music is made by a script, without recordings of others.
+[Download the whole video](https://github.com/semindra-labs/car-scene-launcher/raw/main/docs/video/car-scene.mp4) (one minute, with music, 10 MB). It shows the greeting, the music light, the colours that follow the speed, navigation in Colombo, joining an expressway, the airport expressway at night, the countdown to an exit in Drive mode, the sea front of Colombo, and Fort at night. It is drawn on a PC as well: the drives are simulated, and the name, the weather and the covers are examples. The music is made by a script, without recordings of others.
 
 **Car scene**
 

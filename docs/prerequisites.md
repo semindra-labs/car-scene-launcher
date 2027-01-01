@@ -47,6 +47,5 @@ Turn wireless debugging off again when you have finished. While it is on, others
 
 - Install at your own risk. An app from outside the car maker's store may affect support or warranty.
 - Do not disable the car's own launcher. It is the way back.
-- Coming from a test build (`-debug.apk`), remove that app first, because it is signed with another key. This deletes its trip totals and saved places. From release 1.1.2, 1.2.0 installs over it and keeps them.
 
 Next: [Set Car Scene as the wallpaper](wallpaper.md)
