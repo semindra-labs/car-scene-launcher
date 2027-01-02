@@ -8,7 +8,7 @@ On the car's own screen, parked, with the live weather.
 
 **Start here:** [Before you install](docs/prerequisites.md) · [Set it as the wallpaper](docs/wallpaper.md) · [Download](https://github.com/semindra-labs/car-scene-launcher/releases) · [Video and pictures](#screenshots)
 
-**Status:** the current version is 1.2.1. New in 1.2.1: sign towers with the logos of 23 brands, traffic lights drawn after those in Colombo, the music light on the road in the reality view and on the beat of the music, a weather you can choose yourself, smoother turning, raised roads with clear edges, no buildings standing on roads, and a softer sunset. On the car, the music light on the beat was checked while parked, with Spotify, and the wallpaper runs at 30 pictures a second. The other changes have been checked on a PC, not yet while driving. Version 1.2.0 was tested on one car, a BYD Atto 3 with Android 10, parked and while driving. On that car the car scene and the reality view ran at about 30 pictures a second. Not confirmed yet: that the car scene stays after the greeting.
+**Status:** the current version is 1.2.1. New in 1.2.1: sign towers with the logos of 23 brands, traffic lights drawn after those in Colombo, the music light on the road in the reality view and on the beat of the music, a weather you can choose yourself, smoother turning, raised roads with clear edges, no buildings standing on roads, and a softer sunset. Version 1.2.1 was tested on one car, a BYD Atto 3 with Android 10, parked and while driving, and the music light on the beat with Spotify. On that car the car scene and the reality view ran at about 30 pictures a second. Not confirmed yet: that the car scene stays after the greeting.
 
 ## Car scene
 
