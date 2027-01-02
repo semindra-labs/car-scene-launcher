@@ -64,9 +64,9 @@ The pictures at the top, of the music light and under [Reality view](#reality-vi
 
 **Video**
 
-[![The greeting at night, the music light, then parts of the drives](docs/video/car-scene.gif)](https://github.com/semindra-labs/car-scene-launcher/raw/main/docs/video/car-scene.mp4)
+[![The greeting at night, the music light on the beat, then drives past shop signs and traffic lights](docs/video/car-scene.gif)](https://github.com/semindra-labs/car-scene-launcher/raw/main/docs/video/car-scene.mp4)
 
-[Download the whole video](https://github.com/semindra-labs/car-scene-launcher/raw/main/docs/video/car-scene.mp4) (one minute, with music, 10 MB). It shows the greeting, the music light, the colours that follow the speed, navigation in Colombo, joining an expressway, the airport expressway at night, the countdown to an exit in Drive mode, the sea front of Colombo, and Fort at night. It is drawn on a PC as well: the drives are simulated, and the name, the weather and the covers are examples. It was made with 1.2.0, so the sign towers, the new traffic lights and the music light on the road are not in it. The music is made by a script, without recordings of others.
+[Download the whole video](https://github.com/semindra-labs/car-scene-launcher/raw/main/docs/video/car-scene.mp4) (one minute, with music, 12 MB). It shows the greeting, the music light on the beat, the same light on a road at night, navigation in Colombo, shop signs on two roads, traffic lights on Galle Road, joining an expressway, and Fort at night. It is drawn on a PC as well: the drives are simulated, and the name, the weather and the covers are examples. The light in it is worked out from the music of the video by the same code as in the app. For the music light, the view is moved closer to the car. The music is made by a script, without recordings of others.
 
 **Car scene**
 
