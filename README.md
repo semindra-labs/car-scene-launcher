@@ -1,5 +1,7 @@
 # Car Scene
 
+[![Downloads](https://img.shields.io/github/downloads/semindra-labs/car-scene-launcher/total?label=downloads&color=blue)](https://github.com/semindra-labs/car-scene-launcher/releases/latest)
+
 A 3D car for the screen of a car that runs Android 10, as a live wallpaper or as a home screen. One button changes it to a 3D map of Sri Lanka that follows the car, with navigation and the front camera. Maps and navigation work offline. Only the automatic weather uses the internet, and it can be switched off.
 
 ![Car Scene as the wallpaper of the car, at dusk](docs/screenshots/car-screen.jpg)
